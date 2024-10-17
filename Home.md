@@ -1,0 +1,5 @@
+Welcome to the Bookswap wiki!
+
+M1 délivrable
+[Figma](https://www.figma.com/design/uyHS0PV5RBnmToK2JuTb4h/Bookswap?version-id=6879342924&node-id=0-1&node-type=canvas&t=gaDIUITMLqaiUs00-0)
+[Architecture Diagram](https://lucid.app/lucidchart/a07f4bb7-a054-40e9-95be-d4cbb0485822/edit?viewport_loc=-1324%2C33%2C6059%2C2938%2C0_0&invitationId=inv_d502a57d-8d89-4e37-9a4f-f06ec2cf1941)
